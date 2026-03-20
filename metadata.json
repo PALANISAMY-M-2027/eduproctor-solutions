@@ -1,0 +1,5 @@
+{
+  "name": "EduProctor: Digital Tutor & Student System",
+  "description": "A comprehensive digitalized proctoring system for engineering colleges to track student performance, attendance, skillrack progress, and AI-driven gap analysis using Gemini.",
+  "requestFramePermissions": []
+}

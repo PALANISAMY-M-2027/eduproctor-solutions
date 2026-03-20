@@ -1,0 +1,19 @@
+
+/**
+ * Initial CSV Database Templates for National Engineering College
+ * Fields are comma-separated. Complex objects are JSON-stringified within quotes.
+ */
+
+export const INITIAL_STUDENTS_CSV = `id,name,photoUrl,email,password,year,department,proctorId,parents,academicRecords,attendance,skillrack,internships,achievements,competitions,workshops,coCurricular,extraCurricular,nptel,ptmLogs,leaves,history
+S001,Arun Kumar,https://picsum.photos/seed/arun/200,arun@college.edu,password123,3,CSE,T001,"{""fatherName"":""Rajesh"",""motherName"":""Sita"",""fatherContact"":""9876543210"",""motherContact"":""""}","[{""semester"":1,""gpa"":8.5,""credits"":24,""backlogs"":0,""internalMarks"":{},""externalMarks"":{}},{""semester"":2,""gpa"":8.2,""credits"":24,""backlogs"":0,""internalMarks"":{},""externalMarks"":{}}]","{""Jan"":95,""Feb"":92,""Mar"":88}","{""medals"":12,""level"":15,""totalSolved"":115,""dcCount"":45,""dtCount"":30,""tracksSolved"":5,""tutorialsSolved"":12,""levelBreakdown"": [20,30,25,15,15,10],""languages"":{""C"":40,""Java"":45,""Python"":30}}","[""Google Summer of Code"",""Local Startup""]","[""1st Place - Smart India Hackathon"",""Best Debater 2023""]","[""Smart India Hackathon 2023""]","[""Cloud Computing Workshop""]","[""Debate Club""]","[""Football""]","[{""id"":""N001"",""title"":""Intro to ML"",""status"":""Completed"",""certificateUrl"":""https://example.com/cert1.pdf""},{""id"":""N002"",""title"":""Foundations of Data Science"",""status"":""Enrolled""}]",[],"[ {""id"":""L1"",""startDate"":""2023-10-10"",""endDate"":""2023-10-12"",""reason"":""Fever"",""status"":""Approved""} ]","[{""id"":""h1"",""timestamp"":""2023-10-01T10:00:00Z"",""field"":""Profile"",""oldValue"":""None"",""newValue"":""Created"",""changedBy"":""System""}]"
+S002,Priya Dharshini,https://picsum.photos/seed/priya/200,priya@college.edu,password123,2,IT,T001,"{""fatherName"":""Mani"",""motherName"":""Anitha"",""fatherContact"":""9123456780"",""motherContact"":""""}","[{""semester"":1,""gpa"":9.1,""credits"":24,""backlogs"":0,""internalMarks"":{},""externalMarks"":{}}]","{""Jan"":98,""Feb"":96,""Mar"":100}","{""medals"":25,""level"":22,""totalSolved"":250,""dcCount"":80,""dtCount"":65,""tracksSolved"":12,""tutorialsSolved"":28,""levelBreakdown"": [40,50,60,40,40,20],""languages"":{""Java"":120,""Python"":130}}","[""Microsoft Intern""]","[""Dean's List"",""Coding Club President""]","[""ACM ICPC Regionals""]","[""Full Stack Development""]","[""Coding Club""]","[""Classical Dance""]","[{""id"":""N010"",""title"":""Introduction to Programming"",""status"":""Completed"",""certificateUrl"":""https://example.com/cert-priya.pdf""}]",[],[],"[]"
+S003,Rahul Varma,https://picsum.photos/seed/rahul/200,rahul@college.edu,password123,1,CSE,T002,"{""fatherName"":""Vikram"",""motherName"":""Kala"",""fatherContact"":""8877665544"",""motherContact"":""""}","[{""semester"":1,""gpa"":6.8,""credits"":24,""backlogs"":1,""internalMarks"":{},""externalMarks"":{}}]","{""Jan"":70,""Feb"":65,""Mar"":60}","{""medals"":2,""level"":3,""totalSolved"":15,""dcCount"":5,""dtCount"":2,""tracksSolved"":1,""tutorialsSolved"":5,""levelBreakdown"": [10,5,0,0,0,0],""languages"":{""C"":15}}",[],[],[],"[""Basic Programming""]",[],[],[],"[{""id"":""N020"",""title"":""C Programming Basics"",""status"":""Enrolled""}]","[ {""id"":""L2"",""startDate"":""2023-11-05"",""endDate"":""2023-11-05"",""reason"":""Family Function"",""status"":""Pending""} ]","[]"`;
+
+export const INITIAL_TEACHERS_CSV = `id,name,email,password,photoUrl,department,assignedStudents,history
+T001,Dr. Subramanian,subu@college.edu,password123,https://picsum.photos/seed/subu/200,CSE,"[""S001"",""S002""]",[]
+T002,Prof. Lakshmi,lakshmi@college.edu,password123,https://picsum.photos/seed/lakshmi/200,IT,"[""S003""]",[]`;
+
+export const ADMIN_CREDENTIALS = {
+  email: 'admin@edu.com',
+  password: 'admin'
+};
